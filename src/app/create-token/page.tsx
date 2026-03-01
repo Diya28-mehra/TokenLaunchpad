@@ -1,4 +1,4 @@
-import { TokenForm } from '@/components/TokenForm'
+import { TokenForm } from '@/components/token/TokenForm'
 
 export default function CreateTokenPage() {
   return (
