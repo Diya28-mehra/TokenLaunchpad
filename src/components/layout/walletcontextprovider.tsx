@@ -14,8 +14,12 @@ const WalletProviderInner=({ children }: { children: React.ReactNode })=> {
   const {network} = useNetwork()
   const endpoint = useMemo(() => {
       if (network === WalletAdapterNetwork.Mainnet) {
-        return process.env.NEXT_PUBLIC_MAINNET_RPC 
+        return process.env.NEXT_PUBLIC_MAINNET_RPC || clusterApiUrl(network)    
       }
+      if (network === WalletAdapterNetwork.Devnet) {
+        return process.env.NEXT_PUBLIC_DEVNET_RPC || clusterApiUrl(network)   
+      }
+
       return clusterApiUrl(network)
     }, [network])
   const wallets = useMemo(() => [new PhantomWalletAdapter()], [network])
