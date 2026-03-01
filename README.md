@@ -168,4 +168,5 @@ Or connect your GitHub repo to [vercel.com](https://vercel.com) and add your env
 
 ## 📄 License
 MIT
+---
 Built with ❤️ By Diya on Solana
